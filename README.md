@@ -173,3 +173,4 @@ Original content developed by Amélie Anglade is distributed under the MIT licen
 ## New section
 
 New content
+Hello from my first Git branch practice!
